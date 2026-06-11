@@ -1,0 +1,17 @@
+body {
+    padding-top: 70px;
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+}
+
+.card h3 {
+    font-size: 2rem;
+    margin: 0;
+}
